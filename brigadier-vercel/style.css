@@ -53,8 +53,24 @@ section{padding:85px 8%}
 h2{font:600 clamp(29px,4vw,43px) Cinzel,Georgia,serif;color:#233528;margin:10px 0 18px}
 .lead{max-width:760px;color:#646b60;line-height:1.8}
 .about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:55px;align-items:center}
-.photo-placeholder{min-height:330px;background:linear-gradient(145deg,#50664d,#1c2d21);border:8px solid #e1ddcf;display:grid;place-items:center;color:#e4c45f;text-align:center;font-family:Cinzel,serif;font-size:24px;letter-spacing:2px}
-.photo-placeholder span{display:block;font-size:62px}
+.photo-placeholder {
+    width: 100%;
+    min-height: 450px;
+    background: #e1ddcf;
+    border: 8px solid #e1ddcf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.photo-placeholder img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: contain;
+    object-position: center;
+}
 .quote{border-left:4px solid #c8a33e;padding:16px 22px;margin-top:25px;background:#e6e2d5;color:#4e594a;font:italic 18px Georgia}
 .dark{background:#1b2b20;color:#fff}
 .dark h2{color:#f4f0e4}.dark .section-kicker{color:#d9b94e}.dark .lead{color:#c7cdbf}
@@ -72,3 +88,20 @@ footer{background:#101a13;color:#bfc7b9;padding:25px 7%;display:flex;justify-con
 footer strong{color:#e3c45d}
 @media(max-width:900px){.nav{padding:0 3%;gap:14px}.navlinks{gap:14px}.navlinks a{font-size:12px}.logo{min-width:170px}.search{min-width:150px}}
 @media(max-width:700px){.nav{height:auto;min-height:78px;flex-wrap:wrap;padding:12px 5%;gap:10px}.logo{min-width:0}.crest{width:45px;height:45px;font-size:21px}.logo strong{font-size:12px}.navlinks{order:3;width:100%;justify-content:center;gap:18px;padding:5px 0}.navlinks a{font-size:11px}.search-wrap{max-width:170px;min-width:145px}.search{max-width:170px;height:36px}.hero{height:calc(100vh - 110px);min-height:500px}.hero-content{width:92%}.desc{font-size:13px}.about-grid{grid-template-columns:1fr;gap:30px}.photo-placeholder{min-height:250px}section{padding:65px 7%}.cards,.gallery-grid{grid-template-columns:1fr}.gallery-tile{min-height:145px}}
+.crest {
+    width: 58px;
+    height: 58px;
+    border: 2px solid #263b2c;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.crest img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+}
